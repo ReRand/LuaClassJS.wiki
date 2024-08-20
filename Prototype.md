@@ -52,11 +52,11 @@ print(Example) -- [class Example]
 <td>
 
 #### Arguments:
-> - *?settings* `Object`<br>
-> object with different settings for the client<br>
-> possible settings:
->> - *intents* `Array` or `Number`: gateway intents for the client
->> - *prefix* `String`: prefix for commands
+> - *name* `String`<br>
+> name of the class<br>
+>
+> - *prototable* `Table`<br>
+> prototype data used for the class's properties<br>
 > <br>
 
 <br>
