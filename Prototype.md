@@ -1,0 +1,71 @@
+<table>
+<tr><td>
+
+a class prototype template thing that dictates what should be the basis for all instances<br>
+the main big thing for the module that does all the big cool awesome things
+
+<table>
+
+<tr><td> Lua </td></tr>
+<tr><td>
+
+```lua
+local class = require("classjs")("class");
+
+
+local Example = class "Example" {
+    constructor = function(self, name)
+        self.Name = name;
+    end,
+
+    Test = function(self)
+        return string.lower(self.Name)                            
+    end,
+
+    Type = 1
+
+};
+
+
+print(Example) -- [class Example]
+```
+
+</td></tr>
+</table>
+
+</td><td> 
+
+`Metatable`
+
+</td><td>
+
+- [classjs / lib / classes / Prototype](https://github.com/ReRand/LuaClassJS/tree/master/classjs/lib/classes/Prototype)
+
+</td></tr>
+
+</table>
+
+<table>
+<tr>
+
+<td>
+
+#### Arguments:
+> - *?settings* `Object`<br>
+> object with different settings for the client<br>
+> possible settings:
+>> - *intents* `Array` or `Number`: gateway intents for the client
+>> - *prefix* `String`: prefix for commands
+> <br>
+
+<br>
+
+</td><td>
+
+# [[ + ]](https://github.com/paishee/noscord.js/wiki/Client-Elements)
+
+</td>
+
+</table>
+
+<br> <h1> [🢀 Back](https://github.com/ReRand/LuaClassJS/wiki) </h1>
