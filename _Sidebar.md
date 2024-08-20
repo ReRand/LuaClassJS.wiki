@@ -5,27 +5,27 @@
 >
 > <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/class()) class() </b>
 >
-> </tr> </td> </table>
+> </tr> </td> 
 
-> <table> <tr> <td> 
+> <tr> <td> 
 >
 > <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/extend()) extend() </b>
 >
-> </tr> </td> </table>
+> </tr> </td>
 
-> <table> <tr> <td> 
+> <tr> <td> 
 >
 > <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/new()) new() </b>
 >
-> </tr> </td> </table>
+> </tr> </td> 
 
-> <table> <tr> <td> 
+> <tr> <td> 
 >
 > <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/isa()) isa() </b>
 >
-> </tr> </td> </table>
+> </tr> </td>
 
-> <table> <tr> <td> 
+> <tr> <td> 
 >
 > <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/getclass()) getclass() </b>
 >
@@ -44,3 +44,4 @@
 >> - <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/Prototype.__name) __name </b>
 >> - <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/Prototype.__instances) __instances </b>
 >> - <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/Prototype.__prototype) __prototype </b>
+> <br>
