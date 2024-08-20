@@ -70,7 +70,8 @@ print(ex.Type.__writable) -- true
 > - <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/PrototypeItem.__value) __value </b>
 > - <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/PrototypeItem.__parent) __parent </b>
 > - <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/PrototypeItem.__writable) __writable </b>
-> - <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/PrototypeItem.__writable) __writable </b>
+> - <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/PrototypeItem.__configurable) __configurable </b>
+> - <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/PrototypeItem.__enumerable) __enumerable </b>
 <br>
 
 </td>
