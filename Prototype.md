@@ -2,6 +2,7 @@
 <tr><td>
 
 a class prototype template thing that dictates what should be the basis for all instances<br>
+
 the main big thing for the module that does all the big cool awesome things
 
 <table>
@@ -62,7 +63,7 @@ print(Example) -- [class Example]
 
 </td><td>
 
-# [[ + ]](https://github.com/paishee/noscord.js/wiki/Client-Elements)
+# [[ + ]](https://github.com/ReRand/LuaClassJS/wiki/Prototype-Elements)
 
 </td>
 
