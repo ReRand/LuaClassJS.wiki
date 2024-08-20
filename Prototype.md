@@ -63,7 +63,18 @@ print(Example) -- [class Example]
 
 </td><td>
 
-# [[ + ]](https://github.com/ReRand/LuaClassJS/wiki/Prototype-Elements)
+#### Methods
+> - <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/Prototype.new()) new() </b>
+> - <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/Prototype.__isa()) __isa() </b>
+> - <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/Prototype.__super()) __super() </b>
+
+---
+
+#### Properties
+> - <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/Prototype.__name) __name </b>
+> - <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/Prototype.__instances) __instances </b>
+> - <b> [🛈](https://github.com/ReRand/LuaClassJs/wiki/Prototype.__prototype) __prototype </b>
+<br>
 
 </td>
 
