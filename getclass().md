@@ -64,9 +64,6 @@ print(Example); -- [class Example]
 #### Arguments:
 > - [*name*](https://github.com/ReRand/LuaClassJS/wiki/Prototype.__name) `String`<br>
 > name of the class<br>
->
-> - [*prototable*](https://github.com/ReRand/LuaClassJS/wiki/Prototype.__prototype) `Table`<br>
-> prototype data used for the class's properties<br>
 > <br>
 
 <br>
