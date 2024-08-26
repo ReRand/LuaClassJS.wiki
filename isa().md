@@ -2,7 +2,7 @@
 <tr><td>
 
 checks if a class instance's prototype matches up with a given prototype<br>
-there's also a version in class instances, see [Prototype.__isa()](https://github.com/ReRand/LuaClassJS/wiki/Prototype.__isa)
+there's also a version in class instances, see [Prototype.__isa()](https://github.com/ReRand/LuaClassJS/wiki/Prototype.__isa())
 
 
 to learn how to create classes see keyword [class](https://github.com/ReRand/LuaClassJS/wiki/class)
@@ -13,7 +13,7 @@ to learn how to create classes see keyword [class](https://github.com/ReRand/Lua
 <tr><td>
 
 ```lua
-local class, new isa = require("classjs")("class", "new", "isa");
+local class, new, isa = require("classjs")("class", "new", "isa");
 
 
 local Example = class "Example" {
